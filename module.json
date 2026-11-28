@@ -10,7 +10,7 @@
       "key": "SktBbmltZSxBbmltZVdTLDIwMTktMDktMTkgMTQ6NDA6MDA=",
       "launcher": "ws.anime.mod.servers.animews.anime.jkanime.Main",
       "version": "3.10.30",
-      "status": "ACTIVE"
+      "status": "DISABLE"
    },
    {
       "nombre": "AnimeNinja",
@@ -23,7 +23,7 @@
       "key": "QW5pbWVOaW5qYSxBbmltZVdTLDIwMjItMTAtMjQgMDA6MjE6MDg=",
       "launcher": "ws.anime.mod.servers.animews.anime.animeninja.Main",
       "version": "3.4.22",
-      "status": "ACTIVE"
+      "status": "DISABLE"
    },
    {
       "nombre": "AnimeV1",
@@ -49,14 +49,14 @@
       "key": "SGVudGFpTEEsQW5pbWVXUywyMDIxLTA1LTAzIDE6MDk6MDA=",
       "launcher": "ws.anime.mod.servers.animews.hentai.hentaila.Main",
       "version": "3.5.5",
-      "status": "ACTIVE"
+      "status": "DISABLE"
    },
    {
       "nombre": "MangasIn",
       "tipo": "MANGA",
       "descripcion": "Servidor de Mangas.in",
-      "file": "MangaIn.wsx",
-      "url": "MangaIn.wsx",
+      "file": "MangasIn.wsx",
+      "url": "MangasIn.wsx",
       "icono": "iconos/mangasin.png",
       "creador": "AnimeWS",
       "key": "TWFuZ2FzSW4sQW5pbWVXUywyMDIxLTA5LTA1IDM6NDE6MDA=",
@@ -75,6 +75,6 @@
       "key": "TWFuZ2FPbmksU2hvZXNpdG8sMjAyNi0wNi0yMSAxMjo0NDowMA==",
       "launcher": "ws.anime.mod.servers.animews.manga.mangaoni.Main",
       "version": "3.0.2",
-      "status": "ACTIVE"
+      "status": "DISABLE"
    }
 ]
