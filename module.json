@@ -47,9 +47,9 @@
       "icono": "https://raw.githubusercontent.com/AnimeWS/Module-Repository/refs/heads/main/icons/hentaila.png",
       "creador": "AnimeWS",
       "key": "SGVudGFpTEEsQW5pbWVXUywyMDIxLTA1LTAzIDE6MDk6MDA=",
-      "launcher": "ws.anime.mod.servers.animews.hentai.hentaila.Main",
-      "version": "3.5.5",
-      "status": "DISABLE"
+      "launcher": "ws.anime.mod.servers.animews.anime.hentaila.Main",
+      "version": "4.6.6",
+      "status": "ACTIVE"
    },
    {
       "nombre": "MangasIn",
