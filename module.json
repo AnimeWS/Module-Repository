@@ -9,7 +9,7 @@
       "creador": "AnimeWS",
       "key": "SktBbmltZSxBbmltZVdTLDIwMTktMDktMTkgMTQ6NDA6MDA=",
       "launcher": "ws.anime.mod.servers.animews.anime.jkanime.Main",
-      "version": "4.11.32",
+      "version": "4.11.33",
       "status": "ACTIVE"
    },
    {
@@ -22,7 +22,7 @@
       "creador": "AnimeWS",
       "key": "QW5pbWVOaW5qYSxBbmltZVdTLDIwMjItMTAtMjQgMDA6MjE6MDg=",
       "launcher": "ws.anime.mod.servers.animews.anime.animeninja.Main",
-      "version": "4.5.24",
+      "version": "4.5.25",
       "status": "ACTIVE"
    },
    {
@@ -35,7 +35,7 @@
       "creador": "AnimeWS",
       "key": "QW5pbWVWMSxBbmltZVdTLDIwMjUtMTAtMjMgMDA6NDY6MDA=",
       "launcher": "ws.anime.mod.servers.animews.anime.animev1.Main",
-      "version": "4.3.10",
+      "version": "4.3.11",
       "status": "ACTIVE"
    },
    {
@@ -48,7 +48,7 @@
       "creador": "AnimeWS",
       "key": "SGVudGFpTEEsQW5pbWVXUywyMDIxLTA1LTAzIDE6MDk6MDA=",
       "launcher": "ws.anime.mod.servers.animews.anime.hentaila.Main",
-      "version": "4.6.6",
+      "version": "4.6.7",
       "status": "ACTIVE"
    },
    {
@@ -61,7 +61,7 @@
       "creador": "AnimeWS",
       "key": "TWFuZ2FzSW4sQW5pbWVXUywyMDIxLTA5LTA1IDM6NDE6MDA=",
       "launcher": "ws.anime.mod.servers.animews.manga.mangasin.Main",
-      "version": "4.4.27",
+      "version": "4.4.28",
       "status": "ACTIVE"
    },
    {
@@ -74,7 +74,7 @@
       "creador": "Shoesito",
       "key": "TWFuZ2FPbmksU2hvZXNpdG8sMjAyNi0wNi0yMSAxMjo0NDowMA==",
       "launcher": "ws.anime.mod.servers.animews.manga.mangaoni.Main",
-      "version": "4.0.4",
+      "version": "4.0.5",
       "status": "ACTIVE"
    }
 ]
