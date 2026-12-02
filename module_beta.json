@@ -1,0 +1,15 @@
+[
+     {
+      "nombre": "HentaiView",
+      "tipo": "HENTAI",
+      "descripcion": "Servidor de HentaiView.com",
+      "file": "HentaiView.wsx",
+      "url": "https://github.com/AnimeWS/Module-Repository/raw/refs/heads/main/module/HentaiView.wsx",
+      "icono": "https://raw.githubusercontent.com/AnimeWS/Module-Repository/refs/heads/main/icons/hentaiview.png",
+      "creador": "AnimeWS",
+      "key": "SGVudGFpVmlldyxBbmltZVdTLDIwMjQtMDItMDQgMTk6NTI6MDA=",
+      "launcher": "ws.anime.mod.servers.animews.anime.hentaiview.Main",
+      "version": "4.1.23",
+      "status": "ACTIVE"
+   }
+]
