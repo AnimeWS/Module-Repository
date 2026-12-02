@@ -44,11 +44,24 @@
       "descripcion": "Servidor de LatAnime.org",
       "file": "LatAnime.wsx",
       "url": "https://github.com/AnimeWS/Module-Repository/raw/refs/heads/main/module/LatAnime.wsx",
-      "icono": "https://raw.githubusercontent.com/wordshack/AnimeWSTienda/master/modulos/iconos/latanime.png",
+      "icono": "https://raw.githubusercontent.com/AnimeWS/Module-Repository/refs/heads/main/icons/latanime.png",
       "creador": "AnimeWS",
       "key": "TGF0QW5pbWUsQW5pbWVXUywyMDI0LTExLTEzIDAzOjIyOjI2",
       "launcher": "ws.anime.mod.servers.animews.anime.latanime.Main",
       "version": "4.2.10",
+      "status": "ACTIVE"
+   },
+   {
+      "nombre": "AnimeLHD",
+      "tipo": "ANIME",
+      "descripcion": "Servidor de AnimeLatinoHD.com",
+      "file": "AnimeLHD.wsx",
+      "url": "https://github.com/AnimeWS/Module-Repository/raw/refs/heads/main/module/AnimeLHD.wsx",
+      "icono": "https://raw.githubusercontent.com/AnimeWS/Module-Repository/refs/heads/main/icons/animelhd.png",
+      "creador": "AnimeWS",
+      "key": "QW5pbWVMSEQsQW5pbWVXUywyMDI2LTAxLTI2IDAwOjUzOjAw",
+      "launcher": "ws.anime.mod.servers.animews.anime.animelhd.Main",
+      "version": "4.2.7",
       "status": "ACTIVE"
    },
    {
