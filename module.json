@@ -102,5 +102,18 @@
       "launcher": "ws.anime.mod.servers.animews.manga.mangaoni.Main",
       "version": "4.0.5",
       "status": "ACTIVE"
+   },
+   {
+      "nombre": "LeerCapitulo",
+      "tipo": "MANGA",
+      "descripcion": "Servidor de LeerCapitulo.co",
+      "file": "LeerCapitulo.wsx",
+      "url": "https://github.com/AnimeWS/Module-Repository/raw/refs/heads/main/module/LeerCapitulo.wsx",
+      "icono": "https://raw.githubusercontent.com/AnimeWS/Module-Repository/refs/heads/main/icons/leercapitulo.png",
+      "creador": "AnimeWS",
+      "key": "TGVlckNhcGl0dWxvLEFuaW1lV1MsMjAyNi0wNi0wNCAwNToxMTowMA==",
+      "launcher": "ws.anime.mod.servers.animews.manga.leercapitulo.Main",
+      "version": "4.1.5",
+      "status": "ACTIVE"
    }
 ]
