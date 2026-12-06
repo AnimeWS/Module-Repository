@@ -1,2 +1,15 @@
 [
+    {
+      "nombre": "AnimeNinja",
+      "tipo": "ANIME",
+      "descripcion": "Servidor de AnimeOnline.ninja",
+      "file": "AnimeNinja.wsx",
+      "url": "https://github.com/AnimeWS/Module-Repository/raw/refs/heads/main/module/AnimeNinja.wsx",
+      "icono": "https://raw.githubusercontent.com/AnimeWS/Module-Repository/refs/heads/main/icons/animeninja.png",
+      "creador": "AnimeWS",
+      "key": "QW5pbWVOaW5qYSxBbmltZVdTLDIwMjItMTAtMjQgMDA6MjE6MDg=",
+      "launcher": "ws.anime.mod.servers.animews.anime.animeninja.Main",
+      "version": "4.6.25",
+      "status": "ACTIVE"
+   }
 ]
