@@ -22,7 +22,7 @@
       "creador": "AnimeWS",
       "key": "QW5pbWVOaW5qYSxBbmltZVdTLDIwMjItMTAtMjQgMDA6MjE6MDg=",
       "launcher": "ws.anime.mod.servers.animews.anime.animeninja.Main",
-      "version": "4.6.25",
+      "version": "4.6.28",
       "status": "DISABLE"
    },
    {
@@ -126,7 +126,7 @@
       "creador": "AnimeWS",
       "key": "SGVudGFpVmlldyxBbmltZVdTLDIwMjQtMDItMDQgMTk6NTI6MDA=",
       "launcher": "ws.anime.mod.servers.animews.anime.hentaiview.Main",
-      "version": "4.2.31",
+      "version": "4.2.32",
       "status": "ACTIVE"
    },
    {
